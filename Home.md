@@ -9,9 +9,13 @@ It is designed to display system data by type of CPU or video card temperature, 
 Let's take a look at dependencies:
 ## Required dependencies
 Psutil 5.9.0
+
 Python 3.14.0
+
 Tkinter
+
 Sometimes gputils
+
 
 ## Installation
 If you install the app through installer.bat, the system will install all the dependencies itself
