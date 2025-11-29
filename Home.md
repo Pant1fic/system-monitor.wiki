@@ -32,7 +32,7 @@ Basically $2 per month
 # Where can I find and purchase the pro version
 On patreon or boosty
 
-###Contact me / bug report
+### Contact me / bug report
 1: issues
 2: Telegram - @night111jack 
 3: Mail - wpis045@gmail.com 
